@@ -34,7 +34,7 @@
 
 ## Growing Software Companies
 
-[https://www.amazon.com/Plex-Google-Thinks-Works-Shapes/dp/1416596585](https://www.amazon.com/Plex-Google-Thinks-Works-Shapes/dp/1416596585)
+[In The Plex: How Google Thinks, Works, and Shapes Our Lives](https://www.amazon.com/Plex-Google-Thinks-Works-Shapes/dp/1416596585)
 
 [The Hard Thing About Hard Things: Building a Business When There Are No Easy Answers](https://www.amazon.com/dp/0062273205/)
 

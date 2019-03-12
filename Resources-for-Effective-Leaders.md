@@ -57,3 +57,11 @@
 
 
 # Audio
+
+[How I Built This (Podcast)](https://www.npr.org/podcasts/510313/how-i-built-this)
+
+[The Art of Charm (Podcast)](https://theartofcharm.com/category/podcast-episodes/)
+
+# Apps
+
+[Headspace](https://www.headspace.com/register?utm_source=google&utm_medium=cpc&utm_campaign=917256436&utm_content=51529947492&utm_term=227229874044&headspace&gclid=EAIaIQobChMIwfa6rsH94AIVl6_ICh1B_wZ3EAAYASAAEgJtnPD_BwE)
